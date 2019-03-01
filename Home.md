@@ -14,6 +14,6 @@ To Use Out process hosting 👍
 or delete the tag because the default is out of process 
 
 # OutOfProcess can be 
-1. internal web server 
-2. external web server 
+1. internal web server like kestrel 
+2. external web server like (Nginx,docker,iis)
 
