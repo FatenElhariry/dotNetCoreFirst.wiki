@@ -13,3 +13,7 @@ To Use Out process hosting 👍
 **AspNetCoreHostingModel**  ==> we can change it to OutOfProcess
 or delete the tag because the default is out of process 
 
+# OutOfProcess can be 
+1. internal web server 
+2. external web server 
+
