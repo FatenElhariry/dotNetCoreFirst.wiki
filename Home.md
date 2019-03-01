@@ -9,6 +9,7 @@ To get the type current running hosting process
 inProcess will be hosted in iis 
 inprocess hosting is better than outprocess hosting 
 To Use Out process hosting 👍 
-**AspNetCoreHostingModel ** ==> we can change it to OutOfProcess
+
+**AspNetCoreHostingModel **  ==> we can change it to OutOfProcess
 or delete the tag because the default is out of process 
 
